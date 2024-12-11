@@ -1,2 +1,3 @@
 ### yum
 install PACKAGE
+update
