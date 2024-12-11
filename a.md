@@ -11,4 +11,6 @@ MODULE - ping, copy, apt, user, setup.<br>
 Syntax - ansible-playbook FILE
 
 ### apt-get
-install PACKAGE
+install PACKAGE<br>
+upgrade - to update installed packages<br>
+dist-upgrade - to upgrade the entire system.
