@@ -1,0 +1,2 @@
+### ping
+-I INTERFACE URL to see if a target is accessible on the interface.
