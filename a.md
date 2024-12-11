@@ -1,2 +1,14 @@
+### ansible
+Syntax - ansible HOST -m MODULE -a COMMAND<br>
+HOST - all / GROUP <br>
+MODULE - ping, copy, apt, user, setup.<br>
+-b to run as root user.<br>
+--list-hosts to list the hosts in the inventory file.<br>
+--tree DIRECTORY gather facts in a file named IP in the DIRECTORY.<br>
+-e to declare variable
+
+### ansible-playbook
+Syntax - ansible-playbook FILE
+
 ### apt-get
 install PACKAGE
