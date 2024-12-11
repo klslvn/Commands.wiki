@@ -2,7 +2,9 @@
 Windows
 
 ### ifconfig
-Linux
+INTERFACE down<br>
+INTERFACE up<br>
+INTERFACE IP - to change the IP address of an interface.
 
 ### iwconfig
 wireless configuration
