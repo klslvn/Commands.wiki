@@ -11,7 +11,7 @@ N to shut down after N minutes<br>
 -c to cancel the shutdown.
 
 ### systemctl
--t service to list all services and their status.
-status SERVICE
-stop SERVICE
+-t service to list all services and their status<br>
+status SERVICE<br>
+stop SERVICE<br>
 start SERVICE
