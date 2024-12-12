@@ -3,3 +3,6 @@
 
 ### pgrep
 PROCESS to display the process id's
+
+# python
+-V or --version to see the version
