@@ -2,6 +2,9 @@
 service SERVICE restart<br>
 service 'SERVICE1 SERVICE2' status
 
+### ss
+replaces netstat
+
 ### ssh
 ssh-keygen to generate key pair.<br>
 ssh-copy-id USER@HOST to copy the public key to the target server.
