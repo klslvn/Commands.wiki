@@ -10,7 +10,7 @@ ssh-keygen to generate key pair.<br>
 ssh-copy-id USER@HOST to copy the public key to the target server.
 
 ### shasum
-FILE to generate SHA1 hash of a file
+FILE to generate SHA1 hash of a file<br>
 -a 256 to generate SHA256 hash
 
 ### shutdown
