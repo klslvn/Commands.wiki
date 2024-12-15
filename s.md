@@ -9,6 +9,10 @@ replaces netstat
 ssh-keygen to generate key pair.<br>
 ssh-copy-id USER@HOST to copy the public key to the target server.
 
+### shasum
+FILE to generate SHA1 hash of a file
+-a 256 to generate SHA256 hash
+
 ### shutdown
 N to shut down after N minutes<br>
 -c to cancel the shutdown.
