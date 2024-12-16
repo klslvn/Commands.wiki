@@ -21,4 +21,6 @@ N to shut down after N minutes<br>
 -t service to list all services and their status<br>
 status SERVICE<br>
 stop SERVICE<br>
-start SERVICE
+start SERVICE<br>
+restart SERVICE - to do hard reset<br>
+reload SERVICE - to do soft reset
