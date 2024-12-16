@@ -1,0 +1,20 @@
+# openssl
+genrsa - to generate an RSA private key<br>
+&emsp;N - of N bits, 2048 bits by default<br>
+-aes256 - to encrypt the private key<br>
+-out FILE - to store the private/public key into a file<br>
+rsa<br>
+&emsp;-in FILE - input private key file<br>
+&emsp;-outform PEM<br>
+&emsp;-pubout - to generate a public key<br>
+req<br>
+&emsp;-x509<br>
+&emsp;-new - to generate CSR<br>
+&emsp;-newkey rsa:N - to generate a private key of N length<br>
+&emsp;-keyout KEY - to copy the private key to a separate file<br>
+&emsp;-out CERT - to generate CSR / certificate<br>
+&emsp;-days N - Validity of certificate<br>
+&emsp;-nodes - to generate an unencrypted private key<br>
+x509<br>
+&emsp;-in CERT - to consider the certificate file as an input<br>
+&emsp;-text - to generate text output.
