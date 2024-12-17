@@ -10,6 +10,9 @@ MODULE - ping, copy, apt, user, setup.<br>
 ### ansible-playbook
 Syntax - ansible-playbook FILE
 
+### apk
+alpine package manager
+
 ### apt-get
 install PACKAGE<br>
 upgrade - to update installed packages<br>
