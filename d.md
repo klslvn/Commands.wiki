@@ -12,4 +12,6 @@ exec - needs a command as it creates an additional process<br>
 compose<br>
 &emsp;up<br>
 --detach - defaults to false<br>
--v - to refer to volume, will not work in service
+-v - to refer to volume, will not work in service<br>
+--constraint - hard preference<br>
+--placement-pref - soft preference
