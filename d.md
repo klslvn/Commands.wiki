@@ -8,7 +8,7 @@ version - to see if the client can connect to the server<br>
 run - starts a new container<br>
 &emsp;-d - detached<br>
 &emsp;-p HOST_PORT:CONTAINER_PORT - port mapping<br>
-&emsp;IMAGE
+&emsp;IMAGE<br>
 ps - to see the running process<br>
 info - to check if swarm is active<br>
 container<br>
@@ -79,6 +79,49 @@ swarm<br>
 &emsp;join<br>
 &emsp;&emsp;--token TOKEN - to add a worker<br>
 &emsp;join-token manager - to join the node as a manager<br>
+node<br>
+&emsp;ls - to list the manager, worker<br>
+&emsp;update<br>
+&emsp;&emsp;--role manager NODE - to promote the node as a manager<br>
+&emsp;&emsp;--availability drain NODE - to add a manager to the swarm<br>
+&emsp;&emsp;--label-add KEY=VALUE - to add a label to be used in a constraint<br>
+&emsp;ps - to list the processes in the current node<br>
+&emsp;&emsp;NODE - to list the process in the mentioned node<br>
+service - replace docker run<br>
+&emsp;create<br>
+&emsp;&emsp;--replicas N<br>
+&emsp;&emsp;IMAGE COMMAND<br>
+&emsp;&emsp;--name SERVICE<br>
+&emsp;&emsp;--network NETWORK<br>
+&emsp;&emsp;-p HOST_PORT:CONTAINER_PORT<br>
+&emsp;&emsp;--mount type=mount,source=X,target=TARGET<br>
+&emsp;&emsp;--secret SECRET - to refer to a secret<br>
+&emsp;update<br>
+&emsp;&emsp;--replicas N - to scale up / down the number of replicas<br>
+&emsp;&emsp;--image IMAGE<br>
+&emsp;&emsp;SERVICE<br>
+&emsp;&emsp;--secret-rm - to remove the secret<br>
+&emsp;&emsp;--force - to rebalance<br>
+&emsp;ls - to list the services<br>
+&emsp;ps SERVICE - to list the process in a service<br>
+&emsp;rm SERVICE - to remove the service<br>
+&emsp;scale SERVICE=N - to control the number of replicas<br>
+&emsp;rollback SERVICE - to rollback to the previous version<br>
+stack<br>
+&emsp;deploy<br>
+&emsp;-c FILE STACK - to create a stack based on the config file<br>
+&emsp;ps STACK - to list the status of a stack<br>
+&emsp;services STACK #to display output of all services of a stack<br>
+&emsp;ls - to list the stacks<br>
+secret<br>
+&emsp;create SECRET<br>
+&emsp;&emsp;FILE - to create a secret from a file<br>
+&emsp;&emsp;- to create a secret from a piped echo<br>
+&emsp;ls - to list the secrets<br>
+context<br>
+&emsp;create CONTEXT<br>
+&emsp;&emsp;--docker “host=tcp://HOST:PORT”<br>
+&emsp;&emsp;--docker “host=ssh://HOST” - defined in ~/.ssh/config<br>
 
 start - starts a stopped container<br>
 exec - needs a command as it creates an additional process<br>
