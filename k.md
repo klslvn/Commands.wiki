@@ -5,6 +5,9 @@ To refer to yaml<br>
 -f DIRECTORY - to apply the changes in all the configuration files<br>
 -f URL - to apply the changes in a remote configuration file<br>
 -l LABEL - to apply the changes to the resources matching the label
+## config
+get-contexts - to list the contexts<br>
+set-* - to change the context attributes
 ## create
 To create resources<br>
 deployment<br>
@@ -20,13 +23,19 @@ deployment DEPLOYMENT - to delete a deployment
 To get information about linked resources, events<br>
 deployment/DEPLOYMENT<br>
 node/NODE
+## explain
+To get all attributes<br>
+RESOURCE<br>
+--recursive<br>
+RESOURCE.spec - to get details about all the attributes in the spec<br>
+RESOURCE.spec.ATTRIBUTE #to get details about a specific attribute
 ## expose
-To create clusterIP service, by default
-## run
-To create pod since 1.18<br>
---image IMAGE - to specify the source of the pod<br>
-NAME - to name the pod<br>
---command -- COMMAND - to run a command.
+To create clusterIP service, by default<br>
+deploy/DEPLOYMENT<br>
+--port N - to expose the deployment<br>
+--type<br>
+&emsp;LoadBalancer - to expose as a LoadBalancer<br>
+&emsp;NodePort - to expose as a NodePort
 ## get
 To display info about a resource<br>
 all - to list all the objects in the default namespace<br>
@@ -42,12 +51,29 @@ service - to list all the services<br>
 -o<br>
 &emsp;wide - to display additional information<br>
 &emsp;yaml - to display all metadata about a resource<br>
--w - to watch the change<br>
+-w - to watch the change
+## logs<br>
+deploy/DEPLOYMENT - to display the log of the first container in the first pod<br>
+&emsp;--follow - to display future logs<br>
+&emsp;--tail 1 - to display the last line in the existing file<br>
+pod/POD - to display the log of the first container<br>
+&emsp;-c CONTAINER - to display the log of the specified container<br>
+&emsp;--all-containers=true - to display the log of all the containers<br>
+-l LABEL - to do a label search
+## run
+To create pod since 1.18<br>
+--image IMAGE - to specify the source of the pod<br>
+NAME - to name the pod<br>
+--command -- COMMAND - to run a command
 ## scale
 deployment / deploy / deployments<br>
 &emsp;--replicas <N> - to specify the number of replicas<br>
 &emsp;DEPLOYMENT - to specify the deployment<br>
 
+api-resources - to list the short name, apiversion and kind of all resources in a cluster<br>
+api-versions - to list the api versions supported by the cluster<br>
 completion<br>
 &emsp;SHELL - to enable auto completion, to be sourced<br>
+diff<br>
+&emsp;-f FILE - to identify the difference between the config and what’s running<br>
 version #to determine client and server versions
