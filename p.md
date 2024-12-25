@@ -9,4 +9,6 @@ Install-Module<br>
 &emsp;MODULE<br>
 Set-ExecutionPolicy RemoteSigned
 # python
+## import
+this - to see python philosophy<br>
 -V or --version - to see the version
