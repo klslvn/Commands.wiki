@@ -8,7 +8,11 @@ MODULE - ping, copy, apt, user, setup.<br>
 -e to declare variable
 
 ### ansible-playbook
-Syntax - ansible-playbook FILE
+-b - become<br>
+-i INVENTORY<br>
+FILE<br>
+--key-file FILE<br>
+-u USER<br>
 
 ### apk
 alpine package manager
