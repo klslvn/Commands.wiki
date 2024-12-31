@@ -1,1 +1,21 @@
-Welcome to the Commands wiki!
+[a](https://github.com/klslvn/Commands/wiki/a)<br>
+[b](https://github.com/klslvn/Commands/wiki/b)<br> 
+[c](https://github.com/klslvn/Commands/wiki/c)<br>
+[d](https://github.com/klslvn/Commands/wiki/d)<br>
+[f](https://github.com/klslvn/Commands/wiki/f)<br>
+[g](https://github.com/klslvn/Commands/wiki/g)<br>
+[h](https://github.com/klslvn/Commands/wiki/h)<br>
+[i](https://github.com/klslvn/Commands/wiki/i)<br>
+[k](https://github.com/klslvn/Commands/wiki/k)<br>
+[l](https://github.com/klslvn/Commands/wiki/l)<br>
+[m](https://github.com/klslvn/Commands/wiki/m)<br>
+[n](https://github.com/klslvn/Commands/wiki/n)<br>
+[o](https://github.com/klslvn/Commands/wiki/o)<br>
+[p](https://github.com/klslvn/Commands/wiki/p)<br>
+[r](https://github.com/klslvn/Commands/wiki/r)<br>
+[s](https://github.com/klslvn/Commands/wiki/s)<br>
+[t](https://github.com/klslvn/Commands/wiki/t)<br>
+[u](https://github.com/klslvn/Commands/wiki/u)<br>
+[v](https://github.com/klslvn/Commands/wiki/v)<br>
+[w](https://github.com/klslvn/Commands/wiki/w)<br>
+[y](https://github.com/klslvn/Commands/wiki/y)<br>
