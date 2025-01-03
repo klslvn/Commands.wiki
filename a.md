@@ -14,6 +14,9 @@ FILE<br>
 --key-file FILE<br>
 -u USER<br>
 
+# apachectl
+configtest - to check for errors
+
 ### apk
 alpine package manager
 
