@@ -1,3 +1,8 @@
+# netstat
+-l - listener<br>
+-n - translate IP<br>
+-p - process<br>
+-t - TCP
 # nginx
 -t to verify the syntax of the configuration<br>
 -v to display the version<br>
