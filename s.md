@@ -23,4 +23,6 @@ status SERVICE<br>
 stop SERVICE<br>
 start SERVICE<br>
 restart SERVICE - to do hard reset<br>
-reload SERVICE - to do soft reset
+reload SERVICE - to do soft reset<br>
+enable SERVICE<br>
+list-timers
