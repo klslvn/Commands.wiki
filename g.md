@@ -10,4 +10,6 @@ pull - to see if the workspace is up to date when compared with the checked in v
 -c FILE to encrypt the file<br>
 -d FILE to decrypt the file
 # grep
--o PATTERN - only matching
+-o PATTERN - only matching<br>
+-r - recursive<br>
+-i - case-insensitive
