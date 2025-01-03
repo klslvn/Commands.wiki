@@ -6,6 +6,7 @@ to open certificate wizard in Windows
 -L - follow redirection<br>
 -s - silent, do not display progress meter<br>
 -S - Show error<br>
+-k - insecure<br>
 URL
 
 code . to open files in the current directory in visual code editor
