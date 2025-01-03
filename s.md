@@ -1,6 +1,9 @@
 ### service
-service SERVICE restart<br>
-service 'SERVICE1 SERVICE2' status
+SERVICE<br>
+&emsp;restart<br>
+&emsp;reload<br>
+&emsp;status<br>
+'SERVICE1 SERVICE2'
 
 ### ss
 replaces netstat
