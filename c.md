@@ -2,6 +2,8 @@
 renew --dry-run to check if cert renewal will work as expected
 # certmgr.msc
 to open certificate wizard in Windows
+# crictl
+CLI for CRI compatible containers
 # crontab
 -e - edit<br>
 -l - list
