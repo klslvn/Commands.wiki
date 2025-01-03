@@ -14,12 +14,18 @@ czvf TAR FILE to create, compressed file with verbosity<br>
 xzvf TAR -C DIRECTORY to extract files to mentioned directory
 
 # tmux
+new / new-session<br>
+&emsp;-s SESSION<br>
+a / attach / attach-session<br>
+&emsp;-t SESSION<br>
+ls / list-sessions<br>
+
 Ctrl b is the prefix command<br>
-c - to create a new window<br>
-n - to switch to the next window<br>
-p - to switch to the previous window<br>
-Ctrl N - to go to the specific window<br>
-, - to change the executable name in a specific window<br>
-d - to detach<br>
-s - to switch between sessions<br>
-? - to see the key bindings
+&emsp;c - to create a new window<br>
+&emsp;n - to switch to the next window<br>
+&emsp;p - to switch to the previous window<br>
+&emsp;N - to go to the specific window<br>
+&emsp;, - to change the name<br>
+&emsp;d - to detach<br>
+&emsp;s - to switch between sessions<br>
+&emsp;? - to see the key bindings
