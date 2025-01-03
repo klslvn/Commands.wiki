@@ -1,6 +1,7 @@
 ### pgrep
 PROCESS to display the process id's
 ### ping
+uses ICMP protocol<br>
 -I INTERFACE URL to see if a target is accessible on the interface
 # Powershell
 Import-Module MODULE<br>
