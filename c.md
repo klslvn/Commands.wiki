@@ -2,6 +2,9 @@
 renew --dry-run to check if cert renewal will work as expected
 # certmgr.msc
 to open certificate wizard in Windows
+# crontab
+-e - edit<br>
+-l - list
 # curl
 -L - follow redirection<br>
 -s - silent, do not display progress meter<br>
