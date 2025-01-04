@@ -1,5 +1,5 @@
 # kubeadm
-
+To bootstrap the cluster
 # kubectl
 ## apply
 To refer to yaml<br>
