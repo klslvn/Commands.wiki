@@ -39,6 +39,10 @@ RESOURCE.spec.ATTRIBUTE #to get details about a specific attribute
 To create clusterIP service, by default<br>
 deploy/DEPLOYMENT<br>
 --port N - to expose the deployment<br>
+--target-port M
+--name SERVICE
+--dry-run=client
+-o yaml
 --type<br>
 &emsp;LoadBalancer - to expose as a LoadBalancer<br>
 &emsp;NodePort - to expose as a NodePort
@@ -52,7 +56,7 @@ events - to display all events<br>
 namespaces #to list all the namespaces<br>
 nodes - to list all the nodes<br>
 pods - to list the pods<br>
-service - to list all the services<br>
+service / svc - to list all the services<br>
 -l LABEL - to filter by label<br>
 -o<br>
 &emsp;wide - to display additional information<br>
