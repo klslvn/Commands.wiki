@@ -17,7 +17,8 @@ deployment<br>
 &emsp;NAME - to name the deployment<br>
 &emsp;-- COMMAND - to run a command<br>
 &emsp;--dry-run=client<br>
-&emsp;-o yaml -to generate a yaml
+&emsp;-o yaml -to generate a yaml<br>
+-f FILE
 ## delete
 pod POD - to delete a pod<br>
 deployment DEPLOYMENT - to delete a deployment
@@ -25,6 +26,9 @@ deployment DEPLOYMENT - to delete a deployment
 To get information about linked resources, events<br>
 deployment/DEPLOYMENT<br>
 node/NODE
+## edit
+pod POD - to change the image<br>
+replicaset REPLICASET
 ## explain
 To get all attributes<br>
 RESOURCE<br>
@@ -54,7 +58,7 @@ service - to list all the services<br>
 &emsp;wide - to display additional information<br>
 &emsp;yaml - to display all metadata about a resource<br>
 -w - to watch the change
-## logs<br>
+## logs
 deploy/DEPLOYMENT - to display the log of the first container in the first pod<br>
 &emsp;--follow - to display future logs<br>
 &emsp;--tail 1 - to display the last line in the existing file<br>
@@ -62,6 +66,12 @@ pod/POD - to display the log of the first container<br>
 &emsp;-c CONTAINER - to display the log of the specified container<br>
 &emsp;--all-containers=true - to display the log of all the containers<br>
 -l LABEL - to do a label search
+## replace
+-f FILE
+## rollout
+history deployment/DEPLOYMENT - to get the rollout history of the deployment<br>
+status deployment/DEPLOYMENT - to get the rollout status of the deployment<br>
+undo deployment/DEPLOYMENT - to undo the deployment
 ## run
 To create pod since 1.18<br>
 --image IMAGE - to specify the source of the pod<br>
@@ -69,8 +79,15 @@ NAME - to name the pod<br>
 --command -- COMMAND - to run a command
 ## scale
 deployment / deploy / deployments<br>
-&emsp;--replicas <N> - to specify the number of replicas<br>
 &emsp;DEPLOYMENT - to specify the deployment<br>
+replicaset<br>
+&emsp;REPLICASET - to specify the replica set<br>
+-f FILE<br>
+--replicas <N> - to specify the number of replicas<br>
+## set
+image<br>
+&emsp;deployment/DEPLOYMENT<br>
+&emsp;CONTAINER=IMAGE:VERSION
 
 api-resources - to list the short name, apiversion and kind of all resources in a cluster<br>
 api-versions - to list the api versions supported by the cluster<br>
