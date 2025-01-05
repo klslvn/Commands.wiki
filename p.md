@@ -12,4 +12,6 @@ Set-ExecutionPolicy RemoteSigned
 # python
 ## import
 this - to see python philosophy<br>
--V or --version - to see the version
+-V or --version - to see the version<br>
+-m MODULE<br>
+-n - single process mode
