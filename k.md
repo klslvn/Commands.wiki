@@ -1,5 +1,9 @@
 # kubeadm
 To bootstrap the cluster
+# kube-apiserver
+--basic-auth-file FILE - has a password, username, user ID, group<br>
+--token-auth-file FILE - has a token, username, user ID, group
+--authorization-mode
 # kubectl
 ## apply
 To refer to yaml<br>
