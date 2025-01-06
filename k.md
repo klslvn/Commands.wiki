@@ -2,7 +2,7 @@
 To bootstrap the cluster
 # kube-apiserver
 --basic-auth-file FILE - has a password, username, user ID, group<br>
---token-auth-file FILE - has a token, username, user ID, group
+--token-auth-file FILE - has a token, username, user ID, group<br>
 --authorization-mode
 # kubectl
 ## apply
