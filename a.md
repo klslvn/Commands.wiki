@@ -20,7 +20,10 @@ configtest - to check for errors
 ### apk
 alpine package manager
 
-### apt-get
+# apt
+## apt-cache
+madison PACKAGE - version and the source
+## apt-get
 install PACKAGE<br>
 upgrade - to update installed packages<br>
 dist-upgrade - to upgrade the entire system.
