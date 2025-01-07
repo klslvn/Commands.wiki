@@ -10,7 +10,8 @@ To refer to yaml<br>
 -f FILE - to apply the changes in the configuration file<br>
 -f DIRECTORY - to apply the changes in all the configuration files<br>
 -f URL - to apply the changes in a remote configuration file<br>
--l LABEL - to apply the changes to the resources matching the label
+-l LABEL - to apply the changes to the resources matching the label<br>
+-mount - to specify type, source, target
 ## config
 get-contexts - to list the contexts<br>
 set-* - to change the context attributes
