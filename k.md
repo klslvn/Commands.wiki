@@ -11,7 +11,6 @@ To refer to yaml<br>
 -f DIRECTORY - to apply the changes in all the configuration files<br>
 -f URL - to apply the changes in a remote configuration file<br>
 -l LABEL - to apply the changes to the resources matching the label<br>
--mount - to specify type, source, target
 ## config
 get-contexts - to list the contexts<br>
 set-* - to change the context attributes
@@ -85,7 +84,9 @@ undo deployment/DEPLOYMENT - to undo the deployment
 To create pod since 1.18<br>
 --image IMAGE - to specify the source of the pod<br>
 NAME - to name the pod<br>
---command -- COMMAND - to run a command
+--command -- COMMAND - to run a command<br>
+-mount - to specify type, source, target<br>
+--restart=never - to create a static pod
 ## scale
 deployment / deploy / deployments<br>
 &emsp;DEPLOYMENT - to specify the deployment<br>
