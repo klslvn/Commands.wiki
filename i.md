@@ -1,23 +1,26 @@
 # ip
-link<br>
-&emsp;add INTERFACE_1 type veth peer name INTERFACE_2<br>
-&emsp;set INTERFACE_1<br>
-netns NAMESPACE - to attach the interface to the namespace<br>
-master INTERFACE<br>
-up - to bring up the interface<br>
-del INTERFACE - to delete the interface<br>
 addr<br>
 &emsp;add CIDR dev INTERFACE<br>
-&emsp;-n NAMESPACE<br>
 &emsp;show<br>
-INTERFACE - to display the interface details<br>
-type bridge - to list the interfaces with the bridge network<br>
-route<br>
-&emsp;add CIDR via GATEWAY - if we know the target<br>
-&emsp;add default via GATEWAY - if we don’t know the target<br>
+&emsp;&emsp;INTERFACE - to display the interface details<br>
+&emsp;&emsp;type bridge - to list the interfaces with the bridge network<br>
+&emsp;-n NAMESPACE<br>
+
+link<br>
+&emsp;add INTERFACE_1 type veth peer name INTERFACE_2<br>
+&emsp;del INTERFACE - to delete the interface<br>
+&emsp;set INTERFACE_1<br>
+&emsp;&emsp;master INTERFACE<br>
+&emsp;&emsp;netns NAMESPACE - to attach the interface to the namespace<br>
+&emsp;&emsp;up - to bring up the interface<br>
+
 netns - to list the network namespace<br>
 &emsp;add NAMESPACE<br>
 &emsp;exec NAMESPACE COMMAND - to run a command within a namespace<br>
+
+route<br>
+&emsp;add CIDR via GATEWAY - if we know the target<br>
+&emsp;add default via GATEWAY - if we don’t know the target
 # ipconfig
 Windows
 
