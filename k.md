@@ -24,9 +24,18 @@ To refer to yaml<br>
 -f DIRECTORY - to apply the changes in all the configuration files<br>
 -f URL - to apply the changes in a remote configuration file<br>
 -l LABEL - to apply the changes to the resources matching the label<br>
+## certificate
+approve CSR - to approve the CSR<br>
+deny CSR - to deny the CSR
 ## config
+current-context - to get the current context<br>
+get-clusters - to list the clusters<br>
 get-contexts - to list the contexts<br>
-set-* - to change the context attributes
+set-* - to change the context attributes<br>
+set-context CONTEXT - to change the context<br>
+use-context CONTEXT - to change the context<br>
+view - to view the clusters, contexts and the current context<br>
+--current - to change the current context
 ## create
 To create resources<br>
 configmap CONFIGMAP<br>
@@ -80,7 +89,7 @@ RESOURCE.spec.ATTRIBUTE #to get details about a specific attribute
 ## expose
 To create clusterIP service, by default<br>
 deploy/DEPLOYMENT<br>
---port N - to expose the deployment<br>
+--port / -p N - to expose the deployment<br>
 --target-port M
 --name SERVICE
 --type<br>
@@ -109,13 +118,11 @@ sa / serviceaccount<br>
 secretproviderclass<br>
 secrets<br>
 svc / service / services - to list all the services<br>
--A - to consider all the namespace<br>
--l LABEL - to filter by label<br>
--o<br>
-&emsp;wide - to display additional information<br>
-&emsp;yaml - to display all metadata about a resource<br>
---show-labels #to show the label associated with a pod<br>
--w - to watch the change
+--show-labels #to show the label associated with a pod
+## label
+nodes<br>
+&emsp;NODE<br>
+&emsp;KEY=VALUE
 ## logs
 deploy/DEPLOYMENT - to display the log of the first container in the first pod<br>
 &emsp;--follow - to display future logs<br>
@@ -123,7 +130,7 @@ deploy/DEPLOYMENT - to display the log of the first container in the first pod<b
 pod/POD - to display the log of the first container<br>
 &emsp;-c CONTAINER - to display the log of the specified container<br>
 &emsp;--all-containers=true - to display the log of all the containers<br>
--l LABEL - to do a label search
+-f - to stream it live
 ## replace
 -f FILE
 ## rollout
@@ -147,19 +154,41 @@ replicaset<br>
 ## set
 image<br>
 &emsp;deployment/DEPLOYMENT<br>
-&emsp;CONTAINER=IMAGE:VERSION
+&emsp;CONTAINER=IMAGE:VERSION<br>
+serviceaccount<br>
+&emsp;deployment/DEPLOYMENT<br>
+&emsp;SERVICEACCOUNT
+## taint
+nodes<br>
+&emsp;NODE<br>
+&emsp;KEY=VALUE:EFFECT - to taint a node<br>
+&emsp;KEY- - to remove the taint<br>
+## top
+Performance metrics using metrics-server<br>
+node - to view stats of nodes<br>
+pod - to view stats of pods
 
 api-resources - to list the short name, apiversion and kind of all resources in a cluster<br>
 api-versions - to list the api versions supported by the cluster<br>
 completion<br>
 &emsp;SHELL - to enable auto completion, to be sourced<br>
+cordon NODE - to make the node unschedulable<br>
 diff<br>
 &emsp;-f FILE - to identify the difference between the config and what’s running<br>
+drain NODE - to move the pod from a node and make the node unschedulable<br>
+uncordon NODE - to remove the unschedulable property of a node<br>
 version #to determine client and server versions
 
+-A / --all-namespaces - to consider all the namespace<br>
 --dry-run=client<br>
+--force - to force<br>
+-l / --selector LABEL - to filter by label<br>
 -n / --namespace NAMESPACE<br>
+--no-headers - to not print the headers<br>
 -o<br>
 &emsp;jsonpath=’{ JSON_PATH_QUERY }’<br>
 &emsp;custom-columns=COLUMN:JSON_PATH - .items can be ignored<br>
-&emsp;yaml - to generate the output in yaml
+&emsp;yaml - to generate the output in yaml<br>
+&emsp;wide - to display additional columns<br>
+--sort-by=COLUMN - to sort by a field, .items can be ignored
+-w - to watch the change
