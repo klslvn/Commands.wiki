@@ -1,5 +1,18 @@
+# kill
+-l - to list the signals<br>
+-N - to send a signal to a process
 # kubeadm
-To bootstrap the cluster
+To bootstrap the cluster<br>
+init<br>
+&emsp;--apiserver-advertise-address<br>
+&emsp;--pod-network-cidr CIDR<br>
+
+upgrade<br>
+&emsp;apply VERSION<br>
+&emsp;node - to update other nodes in the control plane<br>
+&emsp;&emsp;config<br>
+&emsp;&emsp;&emsp;--kubelet-version VERSION #to update node config<br>
+&emsp;plan - to do the dry run
 # kube-apiserver
 --basic-auth-file FILE - has a password, username, user ID, group<br>
 --token-auth-file FILE - has a token, username, user ID, group<br>
@@ -16,23 +29,48 @@ get-contexts - to list the contexts<br>
 set-* - to change the context attributes
 ## create
 To create resources<br>
+configmap CONFIGMAP<br>
+&emsp;--from-file=FILE<br>
+&emsp;--from-literal=KEY=VALUE<br>
 deployment<br>
 &emsp;--image IMAGE - to specify the source of the deployment<br>
 &emsp;NAME - to name the deployment<br>
 &emsp;-- COMMAND - to run a command<br>
-&emsp;--dry-run=client<br>
-&emsp;-o yaml -to generate a yaml<br>
+&emsp;--replicas <N> / --replicas=<N><br>
+ingress INGRESS<br>
+&emsp;--rule=”HOST/PATH=SERVICE:PORT”<br>
+namespace NAMESPACE - to create a namespace<br>
+secret<br>
+&emsp;generic SECRET<br>
+&emsp;&emsp;--from-file=FILE<br>
+&emsp;&emsp;--from-literal=KEY=VALUE<br>
+serviceaccount SERVICEACCOUNT<br>
+token SERVICEACCOUNT<br>
+clusterrole ROLE<br>
+&emsp;--verb=ACTION<br>
+&emsp;--resource=RESOURCE<br>
+clusterrolebinding ROLE_BINDING<br>
+&emsp;--clusterrole ROLE<br>
+&emsp;--serviceaccount NAMESPACE:SERVICE_ACCOUNT<br>
+&emsp;--user USER<br>
 -f FILE
 ## delete
 pod POD - to delete a pod<br>
-deployment DEPLOYMENT - to delete a deployment
+deployment DEPLOYMENT - to delete a deployment<br>
+persistentvolumeclaim CLAIM<br>
+replicaset REPLICASET
 ## describe
 To get information about linked resources, events<br>
 deployment/DEPLOYMENT<br>
-node/NODE
+node/NODE<br>
+pod/POD
 ## edit
 pod POD - to change the image<br>
 replicaset REPLICASET
+## exec
+-it - interactive terminal<br>
+CONTAINER<br>
+-- COMMAND
 ## explain
 To get all attributes<br>
 RESOURCE<br>
@@ -45,26 +83,38 @@ deploy/DEPLOYMENT<br>
 --port N - to expose the deployment<br>
 --target-port M
 --name SERVICE
---dry-run=client
--o yaml
 --type<br>
 &emsp;LoadBalancer - to expose as a LoadBalancer<br>
 &emsp;NodePort - to expose as a NodePort
 ## get
 To display info about a resource<br>
 all - to list all the objects in the default namespace<br>
-&emsp;-A - to list all the objects in all the namespace<br>
-deployment - to list all the deployments<br>
+clusterrolebinding<br>
+cm / configmap / configmaps<br>
+csr - to see the CSR, certificate<br>
+daemonset / daemonsets<br>
+deploy / deployment / deployments - to list all the deployments<br>
 events - to display all events<br>
-&emsp;--watch-only #to display future events<br>
-namespaces #to list all the namespaces<br>
-nodes - to list all the nodes<br>
-pods - to list the pods<br>
-service / svc - to list all the services<br>
+&emsp;--watch-only - to display future events<br>
+ns / namespace / namespaces - to list all the namespaces<br>
+node / nodes - to list all the nodes<br>
+pod / pods - to list the pods<br>
+persistentvolume<br>
+persistentvolumeclaim<br>
+replicationcontroller<br>
+replicaset / rs<br>
+rolebindings<br>
+roles<br>
+sa / serviceaccount<br>
+secretproviderclass<br>
+secrets<br>
+svc / service / services - to list all the services<br>
+-A - to consider all the namespace<br>
 -l LABEL - to filter by label<br>
 -o<br>
 &emsp;wide - to display additional information<br>
 &emsp;yaml - to display all metadata about a resource<br>
+--show-labels #to show the label associated with a pod<br>
 -w - to watch the change
 ## logs
 deploy/DEPLOYMENT - to display the log of the first container in the first pod<br>
@@ -93,7 +143,7 @@ deployment / deploy / deployments<br>
 replicaset<br>
 &emsp;REPLICASET - to specify the replica set<br>
 -f FILE<br>
---replicas <N> - to specify the number of replicas<br>
+--replicas N - to specify the number of replicas<br>
 ## set
 image<br>
 &emsp;deployment/DEPLOYMENT<br>
@@ -106,3 +156,10 @@ completion<br>
 diff<br>
 &emsp;-f FILE - to identify the difference between the config and what’s running<br>
 version #to determine client and server versions
+
+--dry-run=client<br>
+-n / --namespace NAMESPACE<br>
+-o<br>
+&emsp;jsonpath=’{ JSON_PATH_QUERY }’<br>
+&emsp;custom-columns=COLUMN:JSON_PATH - .items can be ignored<br>
+&emsp;yaml - to generate the output in yaml
