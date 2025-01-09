@@ -24,6 +24,10 @@ To refer to yaml<br>
 -f DIRECTORY - to apply the changes in all the configuration files<br>
 -f URL - to apply the changes in a remote configuration file<br>
 -l LABEL - to apply the changes to the resources matching the label<br>
+## auth
+can-i
+&emsp;VERB OBJECT - to check if we have the permission<br>
+--as USER - to impersonate a user
 ## certificate
 approve CSR - to approve the CSR<br>
 deny CSR - to deny the CSR
@@ -169,7 +173,9 @@ node - to view stats of nodes<br>
 pod - to view stats of pods
 
 api-resources - to list the short name, apiversion and kind of all resources in a cluster<br>
+&emsp;--namespaced=true|false<br>
 api-versions - to list the api versions supported by the cluster<br>
+cluster-info - to get details about the cluster<br>
 completion<br>
 &emsp;SHELL - to enable auto completion, to be sourced<br>
 cordon NODE - to make the node unschedulable<br>
@@ -182,6 +188,7 @@ version #to determine client and server versions
 -A / --all-namespaces - to consider all the namespace<br>
 --dry-run=client<br>
 --force - to force<br>
+--kubeconfig FILE - to refer to a file<br>
 -l / --selector LABEL - to filter by label<br>
 -n / --namespace NAMESPACE<br>
 --no-headers - to not print the headers<br>
@@ -190,5 +197,13 @@ version #to determine client and server versions
 &emsp;custom-columns=COLUMN:JSON_PATH - .items can be ignored<br>
 &emsp;yaml - to generate the output in yaml<br>
 &emsp;wide - to display additional columns<br>
---sort-by=COLUMN - to sort by a field, .items can be ignored
+--sort-by=COLUMN - to sort by a field, .items can be ignored<br>
+--volume-driver - to use a different volume driver<br>
 -w - to watch the change
+# kubectx
+CONTEXT - to switch the context<br>
+-c to list the current context<br>
+\- to switch to the previous context
+# kubens
+NAMESPACE - to switch the namespace<br>
+\- to go to the previous namespace
