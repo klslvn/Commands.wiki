@@ -9,6 +9,8 @@ Install-Module<br>
 &emsp;-Scope CurrentUser<br>
 &emsp;MODULE<br>
 Set-ExecutionPolicy RemoteSigned
+# ps
+-p 1 - to determine if systemd
 # python
 ## import
 this - to see python philosophy<br>
