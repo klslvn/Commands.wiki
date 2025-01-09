@@ -1,26 +1,28 @@
-### service
+# service
 SERVICE<br>
 &emsp;restart<br>
 &emsp;reload<br>
 &emsp;status<br>
 'SERVICE1 SERVICE2'
 
-### ss
+# ss
 replaces netstat
 
-### ssh
-ssh-keygen to generate key pair.<br>
-ssh-copy-id USER@HOST to copy the public key to the target server.
+# ssh
+-i IDENTITY
+USER@HOST<br>
+ssh-keygen to generate key pair<br>
+ssh-copy-id USER@HOST to copy the public key to the target server
 
-### shasum
+# shasum
 FILE to generate SHA1 hash of a file<br>
 -a 256 to generate SHA256 hash
 
-### shutdown
+# shutdown
 N to shut down after N minutes<br>
 -c to cancel the shutdown.
 
-### systemctl
+# systemctl
 -t service to list all services and their status<br>
 status SERVICE<br>
 stop SERVICE<br>
