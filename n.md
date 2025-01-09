@@ -12,3 +12,5 @@ CLI for containerd containers
 # nmap
 IP to see the open ports<br>
 -A IP to see additional information
+# nslookup
+Query host information from a DNS server
