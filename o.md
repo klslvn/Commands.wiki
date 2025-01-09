@@ -15,6 +15,14 @@ req<br>
 &emsp;-out CERT - to generate CSR / certificate<br>
 &emsp;-days N - Validity of certificate<br>
 &emsp;-nodes - to generate an unencrypted private key<br>
+&emsp;-subj “/C=COUNTRY/ST=STATE/O=ORGANIZATION/CN=NAME”<br>
+&emsp;-config FILE - to pass additional information<br>
 x509<br>
 &emsp;-in CERT - to consider the certificate file as an input<br>
-&emsp;-text - to generate text output.
+&emsp;-text - to generate text output<br>
+&emsp;-req - to sign a CSR<br>
+&emsp;-signkey KEY #for a self-signed certificate<br>
+&emsp;-CA CERT<br>
+&emsp;-CAkey KEY<br>
+&emsp;-out CERT<br>
+&emsp;-noout
