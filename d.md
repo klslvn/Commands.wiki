@@ -14,6 +14,8 @@ create<br>
 &emsp;--name CLUSTER<br>
 inspect CLUSTER - to inspect the clusters<br>
 ls - to list the clusters
+## compose
+up - to create a bridge network
 ## container<br>
 exec<br>
 &emsp;-it - to connect to an existing container<br>
@@ -66,6 +68,8 @@ env<br>
 &emsp;NODE - to display the environment variable of the node<br>
 ssh NODE - to login to the node<br>
 upgrade NODE - to upgrade the version of docker machine
+## exec
+Creates an additional process
 ## image<br>
 build<br>
 &emsp;-f FILE / --file FILE - to build an image from the file<br>
