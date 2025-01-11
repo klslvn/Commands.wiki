@@ -81,17 +81,16 @@ replicaset REPLICASET
 CONTAINER<br>
 -- COMMAND
 ## explain
-To get all attributes<br>
 RESOURCE<br>
 --recursive<br>
 RESOURCE.spec - to get details about all the attributes in the spec<br>
-RESOURCE.spec.ATTRIBUTE #to get details about a specific attribute
+RESOURCE.spec.ATTRIBUTE - to get details about a specific attribute
 ## expose
 To create clusterIP service, by default<br>
 deploy/DEPLOYMENT<br>
 --port / -p N - to expose the deployment<br>
---target-port M
---name SERVICE
+--target-port M<br>
+--name SERVICE<br>
 --type<br>
 &emsp;LoadBalancer - to expose as a LoadBalancer<br>
 &emsp;NodePort - to expose as a NodePort
