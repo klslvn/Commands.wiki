@@ -72,7 +72,7 @@ upgrade NODE - to upgrade the version of docker machine
 Creates an additional process
 ## image<br>
 build<br>
-&emsp;-f FILE / --file FILE - to build an image from the file<br>
+&emsp;-f / --file FILE - to build an image from the file<br>
 &emsp;-t TAG - to apply a tag<br>
 &emsp;. - to build from the Dockerfile in current directory<br>
 history IMAGE - to see the layers of the image<br>
@@ -150,9 +150,8 @@ ls - to list the volumes<br>
 prune - to delete unused volumes
 
 changelog - to refer to docker-changelog in ~/.docker/cli-plugins directory<br>
-compose up<br>
 exec - needs a command as it creates an additional process<br>
-info - to check if swarm is active<br>
+info - to check if swarm is active, to list the configuration values<br>
 login SERVER - to login to registry, defaults to DockerHub<br>
 logout - to logout as credentials are stored locally<br>
 ps - to see the running process<br>
