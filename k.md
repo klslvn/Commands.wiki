@@ -19,11 +19,9 @@ upgrade<br>
 --authorization-mode
 # kubectl
 ## apply
-To refer to yaml<br>
 -f FILE - to apply the changes in the configuration file<br>
 -f DIRECTORY - to apply the changes in all the configuration files<br>
 -f URL - to apply the changes in a remote configuration file<br>
--l LABEL - to apply the changes to the resources matching the label<br>
 ## auth
 can-i
 &emsp;VERB OBJECT - to check if we have the permission<br>
@@ -41,7 +39,6 @@ use-context CONTEXT - to change the context<br>
 view - to view the clusters, contexts and the current context<br>
 --current - to change the current context
 ## create
-To create resources<br>
 configmap CONFIGMAP<br>
 &emsp;--from-file=FILE<br>
 &emsp;--from-literal=KEY=VALUE<br>
@@ -73,7 +70,6 @@ deployment DEPLOYMENT - to delete a deployment<br>
 persistentvolumeclaim CLAIM<br>
 replicaset REPLICASET
 ## describe
-To get information about linked resources, events<br>
 deployment/DEPLOYMENT<br>
 node/NODE<br>
 pod/POD
@@ -100,7 +96,6 @@ deploy/DEPLOYMENT<br>
 &emsp;LoadBalancer - to expose as a LoadBalancer<br>
 &emsp;NodePort - to expose as a NodePort
 ## get
-To display info about a resource<br>
 all - to list all the objects in the default namespace<br>
 clusterrolebinding<br>
 cm / configmap / configmaps<br>
@@ -142,7 +137,6 @@ history deployment/DEPLOYMENT - to get the rollout history of the deployment<br>
 status deployment/DEPLOYMENT - to get the rollout status of the deployment<br>
 undo deployment/DEPLOYMENT - to undo the deployment
 ## run
-To create pod since 1.18<br>
 --image IMAGE - to specify the source of the pod<br>
 NAME - to name the pod<br>
 --command -- COMMAND - to run a command<br>
