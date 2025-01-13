@@ -24,6 +24,8 @@ N to shut down after N minutes<br>
 # sudo
 COMMAND - to run as a root user
 
+# sysctl
+-w VARIABLE=VALUE - to set a variable
 # systemctl
 -t service to list all services and their status<br>
 status SERVICE<br>
