@@ -21,6 +21,8 @@ FILE to generate SHA1 hash of a file<br>
 # shutdown
 N to shut down after N minutes<br>
 -c to cancel the shutdown.
+# sudo
+COMMAND - to run as a root user
 
 # systemctl
 -t service to list all services and their status<br>
