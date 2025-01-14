@@ -16,7 +16,8 @@ ssh-copy-id USER@HOST to copy the public key to the target server
 
 # shasum
 FILE to generate SHA1 hash of a file<br>
--a 256 to generate SHA256 hash
+-a 256 to generate SHA256 hash<br>
+-a 512 to generate SHA512 hash
 
 # shutdown
 N to shut down after N minutes<br>
