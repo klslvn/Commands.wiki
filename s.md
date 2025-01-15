@@ -34,5 +34,5 @@ stop SERVICE<br>
 start SERVICE<br>
 restart SERVICE - to do hard reset<br>
 reload SERVICE - to do soft reset<br>
-enable SERVICE<br>
+enable SERVICE - to start service during boot<br>
 list-timers
