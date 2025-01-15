@@ -1,3 +1,9 @@
+# install
+## Chef
+-P PACKAGE - to deploy a specific package<br>
+-s -- to invoke the script<br>
+-c stable - to deploy the last stable release<br>
+-v VERSION - to deploy a specific version of the package
 # ip
 addr<br>
 &emsp;add CIDR dev INTERFACE<br>
