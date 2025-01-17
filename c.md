@@ -4,7 +4,9 @@ renew --dry-run to check if cert renewal will work as expected
 to open certificate wizard in Windows
 # chef
 generate<br>
-&emsp;cookbook
+&emsp;cookbook<br>
+exec<br>
+&emsp;ruby
 # crictl
 CLI for CRI compatible containers<br>
 logs CONTAINER - to view the logs<br>
