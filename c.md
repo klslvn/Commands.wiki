@@ -6,7 +6,8 @@ to open certificate wizard in Windows
 generate<br>
 &emsp;cookbook<br>
 exec<br>
-&emsp;ruby
+&emsp;ruby<br>
+-E - to specify the environment during bootstrap
 # crictl
 CLI for CRI compatible containers<br>
 logs CONTAINER - to view the logs<br>
