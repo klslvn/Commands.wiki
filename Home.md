@@ -2,10 +2,12 @@
 [b](https://github.com/klslvn/Commands/wiki/b)<br> 
 [c](https://github.com/klslvn/Commands/wiki/c)<br>
 [d](https://github.com/klslvn/Commands/wiki/d)<br>
+[e](https://github.com/klslvn/Commands/wiki/e)<br>
 [f](https://github.com/klslvn/Commands/wiki/f)<br>
 [g](https://github.com/klslvn/Commands/wiki/g)<br>
 [h](https://github.com/klslvn/Commands/wiki/h)<br>
 [i](https://github.com/klslvn/Commands/wiki/i)<br>
+[j](https://github.com/klslvn/Commands/wiki/j)<br>
 [k](https://github.com/klslvn/Commands/wiki/k)<br>
 [l](https://github.com/klslvn/Commands/wiki/l)<br>
 [m](https://github.com/klslvn/Commands/wiki/m)<br>
