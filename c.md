@@ -3,11 +3,27 @@ renew --dry-run to check if cert renewal will work as expected
 # certmgr.msc
 to open certificate wizard in Windows
 # chef
-generate<br>
-&emsp;cookbook<br>
+env - to print the environment variable associated with the chef<br>
+
 exec<br>
 &emsp;ruby<br>
--E - to specify the environment during bootstrap
+&emsp;&emsp;-c cookbooks/COOKBOOK/recipes/RECIPE.rb - to check syntax errors in the recipe<br>
+&emsp;rubocop RUBY_PROGRAM - to inspect the code<br>
+&emsp;foodcritic COOKBOOK_PATH<br>
+&emsp;rspec - executes all recipes in cookbooks/COOKBOOK/spec/unit/recipes<br>
+
+gem<br>
+&emsp;install LIBRARY_NAME - to install a specific ruby gem<br>
+
+generate<br>
+&emsp;cookbook<br>
+&emsp;recipe<br>
+&emsp;template<br>
+
+shell-init - to initialize the shell to use chefDK ruby as primary<br>
+
+-E - to specify the environment during bootstrap<br>
+-v - to see the version
 # crictl
 CLI for CRI compatible containers<br>
 logs CONTAINER - to view the logs<br>
