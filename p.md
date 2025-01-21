@@ -8,6 +8,8 @@ Import-Module MODULE<br>
 Install-Module<br>
 &emsp;-Scope CurrentUser<br>
 &emsp;MODULE<br>
+Invoke-Expression<br>
+Invoke-WebRequest<br>
 Set-ExecutionPolicy RemoteSigned
 # ps
 -p 1 - to determine if systemd
