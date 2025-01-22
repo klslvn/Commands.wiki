@@ -3,10 +3,51 @@
 -N - to send a signal to a process
 # knife
 To communicate with the chef server<br>
+## cookbook
+list - lists the cookbooks in the chef server<br>
+upload COOKBOOK - uploads COOKBOOK to chef server from cookbooks directory<br>
+## data
+create DATA_BAG - to create a data bag in chef server<br>
+&emsp;--secret-file FILE - to create an encrypted data bag<br>
+from file DATA_BAG FILE - to add the file into the data bag<br>
+show
+## environment
+from file ENVIRONMENT.rb - to upload an environment file to the chef server<br>
+list - to list the environments defined in chef server
+## node
+bootstrap - to bootstrap a node<br>
+&emsp;FQDN<br>
+&emsp;-x USER<br>
+&emsp;-P PASSWORD / -i IDENTITY<br>
+&emsp;--sudo<br>
+&emsp;-N <NODE_NAME><br>
+environment set NODE ENVIRONMENT - to assign a node to an environment<br>
+run_list<br>
+&emsp;add SERVER ‘RUN_LIST’ - to add a run list for the server<br>
+&emsp;set SERVER ‘RUN_LIST’ - to set a run list for the mentioned node<br>
+&emsp;set SERVER ‘role[ROLE]’ - to set the role as a runlist for a node<br>
+show NODE_NAME - to display more information about the node<br>
+&emsp;-a ATTRIBUTE - to display the attributes of a specific node<br>
+&emsp;-a ATTRIBUTE.SUB_ATTRIBUTE - to display the sub attribute of a specific node<br>
+## role
+from file FILE - to upload a role to the chef server<br>
+list - list all roles in chef server<br>
+show ROLE - to see the properties of a role<br>
+## ssh
+SERVER / ‘role:ROLE’ - to connect to node / nodes having role as a runlist<br>
+‘COMMAND’<br>
+-x USER<br>
+-i IDENTITY_FILE<br>
+
+client list - returns the short name of the organization with the suffix “-validator”<br>
 converge - applies the runlist mentioned in .kitchen.yml into the virtual instance<br>
 create - creates the virtual instance<br>
 list - to list all the virtual instances which could be used for testing<br>
 login - to connect to the virtual instance<br>
+ssl check - to check if your infrastructure is able to communicate with the chef server<br>
+search INDEX QUERY - QUERY should be “key:value”, INDEX could be client/node/role/environment/data_bags<br>
+verify - to run a test case in the virtual instance to see if it’s in the desired state<br>
+winrm - to connect to a Windows node
 # kubeadm
 To bootstrap the cluster<br>
 init<br>
