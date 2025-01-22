@@ -7,6 +7,9 @@ genrsa - to generate an RSA private key<br>
 &emsp;N - of N bits, 2048 bits by default<br>
 -aes256 - to encrypt the private key<br>
 -out FILE - to store the private/public key into a file<br>
+rand - to create a secret key<br>
+&emsp;-base64<br>
+&emsp;N<br>
 rsa<br>
 &emsp;-in FILE - input private key file<br>
 &emsp;-outform PEM<br>
