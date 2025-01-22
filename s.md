@@ -9,11 +9,15 @@ SERVICE<br>
 replaces netstat
 
 # ssh
--i IDENTITY
+-i IDENTITY<br>
 USER@HOST<br>
-ssh-keygen to generate key pair<br>
-ssh-copy-id USER@HOST to copy the public key to the target server
+## ssh-keygen
+To generate key pair<br>
+-b N - of N bytes<br>
+-f FILE - generate FILE and FILE.pub<br>
+-t rsa<br>
 
+ssh-copy-id USER@HOST to copy the public key to the target server
 # shasum
 FILE to generate SHA1 hash of a file<br>
 -a 256 to generate SHA256 hash<br>
