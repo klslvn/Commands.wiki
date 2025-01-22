@@ -24,6 +24,12 @@ shell-init - to initialize the shell to use chefDK ruby as primary<br>
 
 -E - to specify the environment during bootstrap<br>
 -v - to see the version
+# chef-client
+PROGRAM.rb<br>
+--local-mode / -z - to execute locally<br>
+--runlist “COOKBOOK::RECIPE”<br>
+-r “recipe[COOKBOOK_1::RECIPE_1],recipe[COOKBOOK_2::RECIPE_2]”<br>
+-r “recipe[COOKBOOK]” - apply default recipe default.rb in mentioned cookbook
 # crictl
 CLI for CRI compatible containers<br>
 logs CONTAINER - to view the logs<br>
