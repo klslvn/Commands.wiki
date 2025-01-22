@@ -10,7 +10,9 @@ upload COOKBOOK - uploads COOKBOOK to chef server from cookbooks directory<br>
 create DATA_BAG - to create a data bag in chef server<br>
 &emsp;--secret-file FILE - to create an encrypted data bag<br>
 from file DATA_BAG FILE - to add the file into the data bag<br>
-show
+show<br>
+&emsp;DATA_BAG MEMBER - to pull information about the member<br>
+&emsp;DATA_BAG/MEMBER - to pull information about the member attributes<br>
 ## environment
 from file ENVIRONMENT.rb - to upload an environment file to the chef server<br>
 list - to list the environments defined in chef server
