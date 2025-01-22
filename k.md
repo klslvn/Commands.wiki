@@ -1,6 +1,12 @@
 # kill
 -l - to list the signals<br>
 -N - to send a signal to a process
+# knife
+To communicate with the chef server<br>
+converge - applies the runlist mentioned in .kitchen.yml into the virtual instance<br>
+create - creates the virtual instance<br>
+list - to list all the virtual instances which could be used for testing<br>
+login - to connect to the virtual instance<br>
 # kubeadm
 To bootstrap the cluster<br>
 init<br>
