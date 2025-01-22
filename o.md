@@ -1,3 +1,7 @@
+# ohai
+To display system information in JSON, part of the chef client<br>
+RESOURCE - to pull information about resources such as ip address, hostname, memory<br>
+RESOURCE/SUB_RESOURCE - to pull information about a field within the resource
 # openssl
 genrsa - to generate an RSA private key<br>
 &emsp;N - of N bits, 2048 bits by default<br>
