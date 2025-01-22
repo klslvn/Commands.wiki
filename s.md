@@ -17,7 +17,8 @@ To generate key pair<br>
 -f FILE - generate FILE and FILE.pub<br>
 -t rsa<br>
 
-ssh-copy-id USER@HOST to copy the public key to the target server
+ssh-copy-id USER@HOST to copy the public key to the target server<br>
+sshd -D - to start the ssh daemon
 # shasum
 FILE to generate SHA1 hash of a file<br>
 -a 256 to generate SHA256 hash<br>
