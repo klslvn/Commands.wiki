@@ -5,7 +5,7 @@
 -c stable - to deploy the last stable release<br>
 -v VERSION - to deploy a specific version of the package
 # ip
-addr<br>
+addr / a - to list the IP address<br>
 &emsp;add CIDR dev INTERFACE<br>
 &emsp;show<br>
 &emsp;&emsp;INTERFACE - to display the interface details<br>
