@@ -58,6 +58,8 @@ down - to stop containers, networks, volumes<br>
 &emsp;--rmi all - to remove all images<br>
 &emsp;--rmi local - to remove locally built images<br>
 &emsp;-v - to delete the volume<br>
+restart SERVICE - to restart only a specific service<br>
+stop - to stop components started<br>
 up - to start containers, networks, volumes<br>
 -f FILE - to refer to a file. If multiple files are specified 1st file will be applied first
 ## docker-machine<br>
@@ -150,11 +152,13 @@ ls - to list the volumes<br>
 prune - to delete unused volumes
 
 changelog - to refer to docker-changelog in ~/.docker/cli-plugins directory<br>
+cp FILE CONTAINER:DIRECTORY<br>
 exec - needs a command as it creates an additional process<br>
 images - to list images<br>
 info - to check if swarm is active, to list the configuration values, to check where docker stores its file<br>
 login SERVER - to login to registry, defaults to DockerHub<br>
 logout - to logout as credentials are stored locally<br>
+logs -f CONTAINER<br>
 ps - to see the running process<br>
 pull IMAGE - to pull an image from the registry<br>
 start CONTAINER <br>
