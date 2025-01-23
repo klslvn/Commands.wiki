@@ -23,7 +23,8 @@ sshd -D - to start the ssh daemon
 FILE to generate SHA1 hash of a file<br>
 -a 256 to generate SHA256 hash<br>
 -a 512 to generate SHA512 hash
-
+# shuf
+-i M-N to shuffle numbers in the given range
 # shutdown
 N to shut down after N minutes<br>
 -c to cancel the shutdown.
