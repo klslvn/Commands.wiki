@@ -38,6 +38,7 @@ ps -a - to list the containers if api server is unreachable
 -e - edit<br>
 -l - list
 # curl
+-H HEADER<br>
 -L - follow redirection<br>
 -s - silent, do not display progress meter<br>
 -S - Show error<br>
@@ -45,6 +46,7 @@ ps -a - to list the containers if api server is unreachable
 -o FILE - to output into a file<br>
 -u USER:PASSWORD<br>
 -v - verbose<br>
+-X POST<br>
 URL
 
 code . to open files in the current directory in visual code editor
