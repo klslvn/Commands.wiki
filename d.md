@@ -151,7 +151,8 @@ prune - to delete unused volumes
 
 changelog - to refer to docker-changelog in ~/.docker/cli-plugins directory<br>
 exec - needs a command as it creates an additional process<br>
-info - to check if swarm is active, to list the configuration values<br>
+images - to list images<br>
+info - to check if swarm is active, to list the configuration values, to check where docker stores its file<br>
 login SERVER - to login to registry, defaults to DockerHub<br>
 logout - to logout as credentials are stored locally<br>
 ps - to see the running process<br>
