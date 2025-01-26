@@ -51,7 +51,7 @@ search INDEX QUERY - QUERY should be “key:value”, INDEX could be client/node
 verify - to run a test case in the virtual instance to see if it’s in the desired state<br>
 winrm - to connect to a Windows node
 # kubeadm
-To bootstrap the cluster<br>
+To bootstrap the cluster, requires CNI compatible network fabric<br>
 init<br>
 &emsp;--apiserver-advertise-address<br>
 &emsp;--pod-network-cidr CIDR<br>
