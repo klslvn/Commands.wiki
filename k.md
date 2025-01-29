@@ -227,12 +227,14 @@ drain NODE - to move the pod from a node and make the node unschedulable<br>
 uncordon NODE - to remove the unschedulable property of a node<br>
 version #to determine client and server versions
 
+-a / --show-all - to list completed Jobs<br>
 -A / --all-namespaces - to consider all the namespace<br>
 --dry-run=client<br>
 --force - to force<br>
 --kubeconfig FILE - to refer to a file<br>
 -l / --selector LABEL - to filter by label<br>
 -n / --namespace NAMESPACE<br>
+--record - to record all changes, else subsequent changes are recorded<br>
 --no-headers - to not print the headers<br>
 -o<br>
 &emsp;jsonpath=’{ JSON_PATH_QUERY }’<br>
