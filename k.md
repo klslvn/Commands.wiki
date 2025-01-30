@@ -287,7 +287,15 @@ CONTEXT - to switch the context<br>
 -c to list the current context<br>
 \- to switch to the previous context
 # kubefed
-init
+## init
+FEDERATION
+--host-cluster-context=CONTEXT<br>
+--dns-zone-name=DOMAIN<br>
+--dns-provider=PROVIDER<br>
+## join
+CLUSTER<br>
+--host-cluster-context=CONTEXT<br>
+--secret-name=SECRET
 # kubens
 NAMESPACE - to switch the namespace<br>
 \- to go to the previous namespace
