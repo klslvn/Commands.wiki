@@ -30,9 +30,12 @@ N to shut down after N minutes<br>
 -c to cancel the shutdown.
 # sudo
 COMMAND - to run as a root user
-
 # sysctl
 -w VARIABLE=VALUE - to set a variable
+# sysdig
+-pc<br>
+-c topprocs_net / topprocs_cpu / topprocs_file<br>
+container.name=CONTAINER
 # systemctl
 -t service to list all services and their status<br>
 status SERVICE<br>
