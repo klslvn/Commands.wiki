@@ -81,6 +81,11 @@ upgrade<br>
 can-i
 &emsp;VERB OBJECT - to check if we have the permission<br>
 --as USER - to impersonate a user
+## autoscale
+REPLICATION_CONTROLLER / DEPLOYMENT<br>
+--min M<br>
+--max N<br>
+--cpu-percent N<br>
 ## certificate
 approve CSR - to approve the CSR<br>
 deny CSR - to deny the CSR
@@ -124,10 +129,11 @@ clusterrolebinding ROLE_BINDING<br>
 -f FILE
 ## delete
 pod POD - to delete a pod<br>
-deployment DEPLOYMENT - to delete a deployment<br>
+deploy / deployment DEPLOYMENT - to delete a deployment<br>
 persistentvolumeclaim CLAIM<br>
+psp default<br>
 rc REPLICATION_CONTROLLER<br>
-replicaset REPLICASET<br>
+rs / replicaset REPLICASET<br>
 svc SERVICE
 ## describe
 deployment/DEPLOYMENT<br>
@@ -157,7 +163,11 @@ deploy/DEPLOYMENT<br>
 --name SERVICE<br>
 --type<br>
 &emsp;LoadBalancer - to expose as a LoadBalancer<br>
-&emsp;NodePort - to expose as a NodePort
+&emsp;NodePort - to expose as a NodePort<br>
+pods<br>
+&emsp;POD<br>
+&emsp;--port N<br>
+&emsp;--create-external-load-balancer
 ## get
 all - to list all the objects in the default namespace<br>
 clusterrolebinding<br>
@@ -198,10 +208,17 @@ pod/POD - to display the log of the first container<br>
 -f - to stream it live
 ## replace
 -f FILE
+## rolling-update
+REPLICATION_CONTROLLER / DEPLOYMENT<br>
+--image IMAGE<br>
+--update-period N
 ## rollout
 history deployment/DEPLOYMENT - to get the rollout history of the deployment<br>
+pause<br>
+resume<br>
 status deployment/DEPLOYMENT - to get the rollout status of the deployment<br>
-undo deployment/DEPLOYMENT - to undo the deployment
+undo deployment/DEPLOYMENT - to undo the deployment<br>
+&emsp;--to-revision
 ## run
 --image IMAGE - to specify the source of the pod<br>
 NAME - to name the pod<br>
@@ -211,9 +228,12 @@ NAME - to name the pod<br>
 ## scale
 deployment / deploy / deployments<br>
 &emsp;DEPLOYMENT - to specify the deployment<br>
+rc<br>
+&emsp;REPLICATION_CONTROLLER - to specify the replica controller<br>
 replicaset<br>
 &emsp;REPLICASET - to specify the replica set<br>
 -f FILE<br>
+--current-replicas N<br>
 --replicas N - to specify the number of replicas<br>
 ## set
 image<br>
@@ -266,6 +286,8 @@ version #to determine client and server versions
 CONTEXT - to switch the context<br>
 -c to list the current context<br>
 \- to switch to the previous context
+# kubefed
+init
 # kubens
 NAMESPACE - to switch the namespace<br>
 \- to go to the previous namespace
