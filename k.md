@@ -90,6 +90,9 @@ get-clusters - to list the clusters<br>
 get-contexts - to list the contexts<br>
 set-* - to change the context attributes<br>
 set-context CONTEXT - to change the context<br>
+unset<br>
+&emsp;clusters<br>
+&emsp;contexts<br>
 use-context CONTEXT - to change the context<br>
 view - to view the clusters, contexts and the current context<br>
 --current - to change the current context
@@ -123,17 +126,23 @@ clusterrolebinding ROLE_BINDING<br>
 pod POD - to delete a pod<br>
 deployment DEPLOYMENT - to delete a deployment<br>
 persistentvolumeclaim CLAIM<br>
-replicaset REPLICASET
+rc REPLICATION_CONTROLLER<br>
+replicaset REPLICASET<br>
+svc SERVICE
 ## describe
 deployment/DEPLOYMENT<br>
+jobs/JOB<br>
 node/NODE<br>
-pod/POD
+ns/NAMESPACE<br>
+pod/POD<br>
+rc/REPLICATION_CONTROLLER
 ## edit
 pod POD - to change the image<br>
 replicaset REPLICASET
 ## exec
+POD<br>
+-c CONTAINER<br>
 -it - interactive terminal<br>
-CONTAINER<br>
 -- COMMAND
 ## explain
 RESOURCE<br>
@@ -154,22 +163,25 @@ all - to list all the objects in the default namespace<br>
 clusterrolebinding<br>
 cm / configmap / configmaps<br>
 csr - to see the CSR, certificate<br>
-daemonset / daemonsets<br>
+ds / daemonset / daemonsets<br>
 deploy / deployment / deployments - to list all the deployments<br>
+endpoints<br>
 events - to display all events<br>
 &emsp;--watch-only - to display future events<br>
+hpa<br>
 ns / namespace / namespaces - to list all the namespaces<br>
 node / nodes - to list all the nodes<br>
 pod / pods - to list the pods<br>
-persistentvolume<br>
+pv / persistentvolume<br>
 persistentvolumeclaim<br>
-replicationcontroller<br>
+rc / replicationcontroller<br>
 replicaset / rs<br>
 rolebindings<br>
 roles<br>
 sa / serviceaccount<br>
 secretproviderclass<br>
 secrets<br>
+statefulsets<br>
 svc / service / services - to list all the services<br>
 --show-labels #to show the label associated with a pod
 ## label
