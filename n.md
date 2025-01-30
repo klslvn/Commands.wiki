@@ -11,8 +11,15 @@ CLI for containerd containers
 -V to display the version and configuration arguments
 # nl
 FILE - to display the line number for each record
+# node
+-v - version
 # nmap
 IP to see the open ports<br>
 -A IP to see additional information
+# npm
+install<br>
+&emsp;-g MODULE<br>
+&emsp;--save-dev PLUGIN<br>
+&emsp;--save PLUGIN
 # nslookup
 Query host information from a DNS server
