@@ -56,6 +56,12 @@ init<br>
 &emsp;--apiserver-advertise-address<br>
 &emsp;--pod-network-cidr CIDR<br>
 
+join<br>
+&emsp;--token TOKEN<br>
+&emsp;MASTER<br>
+
+reset
+
 upgrade<br>
 &emsp;apply VERSION<br>
 &emsp;node - to update other nodes in the control plane<br>
@@ -217,7 +223,7 @@ pod - to view stats of pods
 api-resources - to list the short name, apiversion and kind of all resources in a cluster<br>
 &emsp;--namespaced=true|false<br>
 api-versions - to list the api versions supported by the cluster<br>
-cluster-info - to get details about the cluster<br>
+cluster-info - to get details about the cluster, master URL<br>
 completion<br>
 &emsp;SHELL - to enable auto completion, to be sourced<br>
 cordon NODE - to make the node unschedulable<br>
