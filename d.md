@@ -161,12 +161,15 @@ logout - to logout as credentials are stored locally<br>
 logs -f CONTAINER<br>
 ps - to see the running process<br>
 pull IMAGE - to pull an image from the registry<br>
+rm CONTAINER<br>
 start CONTAINER <br>
+stop CONTAINER<br>
 version - to see if the client can connect to the server<br>
 
 --constraint - hard preference<br>
 --context / -c CONTEXT - to use a context<br>
 --detach - defaults to false<br>
+--filter FILTER<br>
 --network=host - will not use virtual network<br>
 --network=none - to remove eth0 and use localhost<br>
 --placement-pref - soft preference<br>
